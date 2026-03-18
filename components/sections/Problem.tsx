@@ -41,15 +41,26 @@ const problems = [
 export default function Problem() {
 
     return (
-        <section className="py-32 bg-[#F8FAFC]">
 
-            <div className="max-w-7xl mx-auto px-6">
+        <section className="py-28 bg-white relative overflow-hidden">
+
+            {/* subtle brand glow */}
+
+            <div className="absolute -top-32 right-0 w-[600px] h-[400px] bg-[#0b2150]/10 blur-[140px] rounded-full"></div>
+            <div className="absolute bottom-[-100px] left-0 w-[500px] h-[350px] bg-[#c1293e]/10 blur-[140px] rounded-full"></div>
+
+
+            <div className="max-w-7xl mx-auto px-6 relative z-10">
 
                 {/* Section Header */}
 
                 <div className="text-center max-w-3xl mx-auto">
 
-                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-[#0B1215]">
+                    <p className="text-sm uppercase tracking-[0.3em] text-[#c1293e] font-semibold">
+                        Compliance Challenges
+                    </p>
+
+                    <h2 className="mt-4 text-4xl md:text-5xl font-bold tracking-tight text-[#0b2150]">
                         Why Sponsor Compliance Fails
                     </h2>
 
@@ -61,6 +72,7 @@ export default function Problem() {
                     </p>
 
                 </div>
+
 
                 {/* Two Column Layout */}
 
@@ -81,7 +93,7 @@ export default function Problem() {
                             alt="Compliance workflow dashboard"
                             width={600}
                             height={500}
-                            className="rounded-xl shadow-xl"
+                            className="rounded-xl shadow-xl border border-gray-200"
                         />
 
                     </motion.div>
@@ -91,7 +103,9 @@ export default function Problem() {
 
                     <div className="relative">
 
-                        <div className="absolute left-6 top-0 bottom-0 w-[2px] bg-gray-200"></div>
+                        {/* Timeline Line */}
+
+                        <div className="absolute left-6 top-0 bottom-0 w-[2px] bg-gradient-to-b from-[#0b2150] via-[#c1293e] to-transparent"></div>
 
                         <div className="space-y-14">
 
@@ -107,18 +121,22 @@ export default function Problem() {
                                         whileInView={{ opacity: 1, x: 0 }}
                                         transition={{ duration: 0.6, delay: index * 0.15 }}
                                         viewport={{ once: true }}
-                                        className="flex gap-6 items-start"
+                                        className="flex gap-6 items-start group"
                                     >
 
-                                        <div className="relative z-10 flex items-center justify-center w-12 h-12 rounded-full bg-[#0F766E] text-white shadow-lg">
+                                        {/* Icon */}
+
+                                        <div className="relative z-10 flex items-center justify-center w-12 h-12 rounded-full bg-[#0b2150] text-white shadow-md group-hover:bg-[#c1293e] transition">
 
                                             <Icon size={20} />
 
                                         </div>
 
+                                        {/* Content */}
+
                                         <div>
 
-                                            <h3 className="text-lg font-semibold text-[#0B1215]">
+                                            <h3 className="text-lg font-semibold text-[#0b2150]">
                                                 {item.title}
                                             </h3>
 
@@ -142,8 +160,7 @@ export default function Problem() {
 
             </div>
 
-            <div className="absolute bottom-[-80px] left-1/2 -translate-x-1/2 w-[1200px] h-[300px] bg-gradient-to-r from-transparent via-[#14B8A6]/30 to-transparent blur-[140px]"></div>
-
         </section>
+
     );
 }

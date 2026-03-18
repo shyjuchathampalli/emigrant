@@ -13,14 +13,17 @@ const features = [
 ];
 
 export default function Solution() {
+
     return (
-        <section className="py-32 bg-gradient-to-b from-white to-[#F8FAFC] relative overflow-hidden">
 
-            {/* subtle background glow */}
+        <section className="py-28 bg-gradient-to-b from-white to-[#F7F9FC] relative overflow-hidden">
 
-            {/* Top centered teal glow */}
+            {/* Background brand glow */}
 
-            <div className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[1100px] h-[320px] bg-gradient-to-b from-[#14B8A6]/25 to-transparent blur-[120px]"></div>
+            <div className="absolute top-[-120px] right-[-120px] w-[500px] h-[500px] bg-[#0b2150]/10 rounded-full blur-[160px]"></div>
+
+            <div className="absolute bottom-[-120px] left-[-120px] w-[500px] h-[500px] bg-[#c1293e]/10 rounded-full blur-[160px]"></div>
+
 
             <div className="max-w-7xl mx-auto px-6 relative">
 
@@ -28,10 +31,14 @@ export default function Solution() {
 
                 <div className="text-center max-w-3xl mx-auto">
 
-                    <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-[#0B1215] leading-tight">
+                    <p className="text-sm uppercase tracking-[0.3em] text-[#c1293e] font-semibold">
+                        The Solution
+                    </p>
+
+                    <h2 className="mt-4 text-4xl md:text-5xl font-bold tracking-tight text-[#0b2150] leading-tight">
 
                         A Smarter Infrastructure
-                        <span className="block text-[#0F766E]">
+                        <span className="block text-[#c1293e]">
                             for Sponsor Licence Compliance
                         </span>
 
@@ -40,15 +47,16 @@ export default function Solution() {
                     <p className="mt-6 text-lg text-gray-600 leading-relaxed">
 
                         eMigrant replaces fragmented spreadsheets and manual record keeping
-                        with a <span className="font-semibold text-[#0B1215]">structured digital compliance system</span>.
+                        with a <span className="font-semibold text-[#0b2150]">structured digital compliance system</span>.
                         The platform continuously monitors sponsor obligations,
                         manages migrant worker documentation,
                         and proactively alerts organisations before
-                        <span className="font-semibold text-[#0B1215]"> compliance risks emerge.</span>
+                        <span className="font-semibold text-[#0b2150]"> compliance risks emerge.</span>
 
                     </p>
 
                 </div>
+
 
                 {/* Layout */}
 
@@ -64,9 +72,9 @@ export default function Solution() {
                         className="relative"
                     >
 
-                        {/* glow behind image */}
+                        {/* subtle glow */}
 
-                        <div className="absolute -inset-6 bg-[#14B8A6]/15 blur-3xl rounded-3xl"></div>
+                        <div className="absolute -inset-6 bg-[#0b2150]/10 blur-3xl rounded-3xl"></div>
 
                         <div className="relative w-full h-[420px] lg:h-[460px]">
 
@@ -94,17 +102,27 @@ export default function Solution() {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 transition={{ duration: 0.5, delay: index * 0.15 }}
                                 viewport={{ once: true }}
-                                className="flex gap-4 items-start p-5 rounded-xl border border-gray-200 bg-white shadow-sm hover:shadow-md transition"
+                                className="flex gap-4 items-start p-5 rounded-xl border border-gray-200 bg-white shadow-sm hover:shadow-lg transition group"
                             >
 
-                                <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-[#0F766E]/10">
+                                {/* Icon */}
 
-                                    <CheckCircle className="text-[#0F766E]" size={18} />
+                                <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-[#0b2150]/10 group-hover:bg-[#c1293e]/15 transition">
+
+                                    <CheckCircle
+                                        className="text-[#0b2150] group-hover:text-[#c1293e] transition"
+                                        size={18}
+                                    />
 
                                 </div>
 
+
+                                {/* Text */}
+
                                 <p className="text-gray-700 text-base leading-relaxed">
+
                                     {item}
+
                                 </p>
 
                             </motion.div>
@@ -118,5 +136,7 @@ export default function Solution() {
             </div>
 
         </section>
+
     );
+
 }

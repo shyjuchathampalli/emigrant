@@ -10,7 +10,17 @@ export default function DemoButtonWhite({ children }: any) {
 
         <button
             onClick={openDemo}
-            className="bg-white text-[#0F766E] px-6 py-3 rounded-lg hover:bg-[#0c5f59] transition"
+            className="
+                bg-white
+                text-[#c1293e]
+                px-6 py-3
+                rounded-lg
+                font-medium
+                border border-[#c1293e]
+                hover:bg-[#c1293e]
+                hover:text-white
+                transition
+            "
         >
 
             {children}
@@ -18,4 +28,5 @@ export default function DemoButtonWhite({ children }: any) {
         </button>
 
     );
+
 }

@@ -1,45 +1,90 @@
+"use client";
+
+import Image from "next/image";
 import DemoButton from "@/components/DemoButton";
 
 export default function Navbar() {
+
     return (
-        <header className="fixed top-0 w-full z-50 bg-[#0B1215]/80 backdrop-blur-md border-b border-white/5">
 
-            <div className="max-w-7xl mx-auto px-6">
+        <header className="fixed top-0 w-full z-50">
 
-                <nav className="flex items-center justify-between h-16">
+            {/* Glass Background */}
+
+            <div className="absolute inset-0 bg-[#0b2150]/90 backdrop-blur-xl border-b border-white/10"></div>
+
+            <div className="relative max-w-7xl mx-auto px-6">
+
+                <nav className="flex items-center justify-between h-[78px]">
 
                     {/* Logo */}
-                    <div className="text-lg font-semibold tracking-tight text-[#14B8A6]">
-                        eMigrant
+
+                    <div className="flex items-center">
+
+                        <Image
+                            src="/emigrant-logo.png"
+                            alt="eMigrant Logo"
+                            width={160}
+                            height={42}
+                            priority
+                            className="object-contain"
+                        />
+
                     </div>
 
-                    {/* Right Side Menu */}
-                    <div className="flex items-center gap-8">
+
+                    {/* Navigation Links */}
+
+                    <div className="hidden md:flex items-center gap-10 text-sm font-medium">
 
                         <a
                             href="#features"
-                            className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
+                            className="text-gray-300 hover:text-white transition"
                         >
                             Features
                         </a>
 
                         <a
                             href="#pricing"
-                            className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
+                            className="text-gray-300 hover:text-white transition"
                         >
                             Pricing
                         </a>
 
                         <a
                             href="#security"
-                            className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
+                            className="text-gray-300 hover:text-white transition"
                         >
                             Security
                         </a>
 
-                        {/* CTA Button */}
+                        <a
+                            href="#compliance"
+                            className="text-gray-300 hover:text-white transition"
+                        >
+                            Compliance Hub
+                        </a>
+
+                    </div>
+
+
+                    {/* Right Side */}
+
+                    <div className="flex items-center gap-4">
+
+                        {/* Login */}
+
+                        <a
+                            href="#login"
+                            className="hidden md:block text-gray-300 hover:text-white text-sm transition"
+                        >
+                            Log In
+                        </a>
+
+                        {/* CTA */}
+
                         <DemoButton>
-                            Book Demo
+                        Book Demo
                         </DemoButton>
 
                     </div>
@@ -48,6 +93,12 @@ export default function Navbar() {
 
             </div>
 
+
+            {/* Bottom Glow */}
+
+            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[120px] bg-[#c1293e]/30 blur-[120px] opacity-60 pointer-events-none"></div>
+
         </header>
+
     );
 }
