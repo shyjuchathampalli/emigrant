@@ -77,7 +77,7 @@ export default function PostBrexit() {
           <p className="mt-6 text-lg text-gray-600 leading-relaxed">
 
             Hiring international talent is no longer just HR administration —
-            it is now a **regulated compliance responsibility** for every
+            it is now a <b>regulated compliance responsibility</b> for every
             UK sponsor licence employer.
 
           </p>

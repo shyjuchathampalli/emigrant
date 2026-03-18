@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+
 import { DemoProvider } from "@/context/DemoContext";
 import CalendlyDrawer from "@/components/CalendlyDrawer";
+
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -21,24 +25,39 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
+
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
 
         <DemoProvider>
 
-          {children}
+          {/* Navbar */}
+
+          <Navbar />
+
+          {/* Page Content */}
+
+          <main>
+            {children}
+          </main>
+
+          {/* Footer */}
+
+          <Footer />
+
+          {/* Calendly */}
 
           <CalendlyDrawer />
 
         </DemoProvider>
 
       </body>
+
     </html>
   );
 }

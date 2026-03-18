@@ -1,4 +1,6 @@
 "use client";
+//import privacyPolicy from "@/app/privacy-policy/page";
+import PrivacyPolicy from "@/app/privacy-policy/page";
 
 import Image from "next/image";
 
@@ -68,12 +70,20 @@ export default function Footer() {
 
                     <div className="flex gap-6">
 
-                        <a href="#" className="hover:text-[#0b2150] transition">
+                        <a href="/privacy-policy" className="hover:text-[#0b2150] transition">
                             Privacy Policy
                         </a>
 
-                        <a href="#" className="hover:text-[#0b2150] transition">
-                            Terms
+                        <a href="/esg-policy" className="hover:text-[#0b2150] transition">
+                            ESG Policy
+                        </a>
+
+                        <a href="/diversity-inclusion-policy" className="hover:text-[#0b2150] transition">
+                            Diversity & Inclusion Policy
+                        </a>
+
+                        <a href="/health-safety-policy" className="hover:text-[#0b2150] transition">
+                            Health & Safety Policy
                         </a>
 
                     </div>

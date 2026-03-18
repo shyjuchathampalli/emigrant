@@ -98,14 +98,6 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row justify-center gap-4">
 
-            <button
-              className="border border-[#0b2150]/30 text-[#0b2150]
-                         hover:bg-[#0b2150] hover:text-white
-                         transition px-7 py-3 rounded-lg font-medium"
-            >
-              Start Free Compliance Check
-            </button>
-
             <DemoButton>
             Book a Demo
             </DemoButton>
