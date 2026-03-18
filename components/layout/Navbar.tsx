@@ -37,6 +37,21 @@ export default function Navbar() {
 
                     <div className="hidden md:flex items-center gap-10 text-sm font-medium">
 
+
+                        <a
+                            href="#brexit"
+                            className="text-gray-300 hover:text-white transition"
+                        >
+                            Why eMigrant
+                        </a>
+
+                        <a
+                            href="#solution"
+                            className="text-gray-300 hover:text-white transition"
+                        >
+                            Solution
+                        </a>
+
                         <a
                             href="#features"
                             className="text-gray-300 hover:text-white transition"
@@ -51,19 +66,7 @@ export default function Navbar() {
                             Pricing
                         </a>
 
-                        <a
-                            href="#security"
-                            className="text-gray-300 hover:text-white transition"
-                        >
-                            Security
-                        </a>
-
-                        <a
-                            href="#compliance"
-                            className="text-gray-300 hover:text-white transition"
-                        >
-                            Compliance Hub
-                        </a>
+                        
 
                     </div>
 

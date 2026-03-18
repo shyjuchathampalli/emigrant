@@ -16,7 +16,7 @@ export default function Solution() {
 
     return (
 
-        <section className="py-28 bg-gradient-to-b from-white to-[#F7F9FC] relative overflow-hidden">
+        <section id="solution" className="py-28 bg-gradient-to-b from-white to-[#F7F9FC] relative overflow-hidden">
 
             {/* Background brand glow */}
 

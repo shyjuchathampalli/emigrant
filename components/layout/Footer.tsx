@@ -35,6 +35,14 @@ export default function Footer() {
 
                     <div className="flex gap-8 text-sm text-gray-600">
 
+                        <a href="#brexit" className="hover:text-[#0b2150] transition">
+                            Why eMigrant
+                        </a>
+
+                        <a href="#solution" className="hover:text-[#0b2150] transition">
+                            Solution
+                        </a>
+
                         <a href="#features" className="hover:text-[#0b2150] transition">
                             Features
                         </a>
@@ -43,13 +51,7 @@ export default function Footer() {
                             Pricing
                         </a>
 
-                        <a href="#" className="hover:text-[#0b2150] transition">
-                            Compliance
-                        </a>
-
-                        <a href="#" className="hover:text-[#0b2150] transition">
-                            Contact
-                        </a>
+                        
 
                     </div>
 
