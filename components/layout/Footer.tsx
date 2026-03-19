@@ -27,7 +27,19 @@ export default function Footer() {
                         />
 
                         <p className="mt-4 text-gray-600">
+                            Weatherill House, New South Quarter, 23, 
+                        </p>
+                        <p className="mt-2 text-gray-600">
+                            Whitestone Way, Croydon, England, CR0 4WF
+                        </p>
+                        <p className="mt-4 text-gray-600">
                             London, United Kingdom
+                        </p>
+
+                        <p className="mt-4 text-blue-800">
+                            Email: <a href="mailto:sales@e-migrant.co.uk" className="text-blue-800 hover:underline">
+                                sales@e-migrant.co.uk
+                            </a>
                         </p>
 
                     </div>
