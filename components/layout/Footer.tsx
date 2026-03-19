@@ -36,8 +36,8 @@ export default function Footer() {
                             London, United Kingdom
                         </p>
 
-                        <p className="mt-4 text-blue-800">
-                            Email: <a href="mailto:sales@e-migrant.co.uk" className="text-blue-800 hover:underline">
+                        <p className="mt-4 text-[#0b2150]">
+                            Email: <a href="mailto:sales@e-migrant.co.uk" className="text-[#0b2150] hover:underline">
                                 sales@e-migrant.co.uk
                             </a>
                         </p>
