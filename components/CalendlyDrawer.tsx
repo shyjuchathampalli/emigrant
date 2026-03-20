@@ -51,7 +51,7 @@ export default function CalendlyDrawer() {
                         <div className="flex-1">
 
                             <InlineWidget
-                                url="https://calendly.com/YOUR_CALENDLY_LINK/demo"
+                                url="https://calendly.com/e-migrant-sales/30min"
                                 styles={{ height: "100%" }}
                             />
 
