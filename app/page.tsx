@@ -17,9 +17,9 @@ export default function Home() {
 
       <Hero />
 
-      <PostBrexit />
-
       <Problem />
+
+      <PostBrexit />
 
       <Solution />
 

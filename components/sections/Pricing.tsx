@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
+import DemoButtonFull from "../DemoButtonFull";
 
 const plans = [
   {
@@ -32,7 +33,7 @@ const plans = [
   {
     name: "Enterprise",
     price: "Custom",
-    workers: "Unlimited workers",
+    workers: "More than 50 workers",
     features: [
       "Unlimited workforce records",
       "Advanced compliance reporting",
@@ -157,18 +158,9 @@ export default function Pricing() {
 
               {/* CTA */}
 
-              <button
-                className={`
-                  mt-10 w-full py-3 rounded-lg font-medium transition
-                  ${plan.highlight
-                    ? "bg-[#c1293e] text-white hover:bg-[#a82235] shadow-lg shadow-[#c1293e]/30"
-                    : "border border-gray-300 text-[#0b2150] hover:bg-[#0b2150] hover:text-white"}
-                `}
-              >
-
-                {plan.price === "Custom" ? "Contact Sales" : "Get Started"}
-
-              </button>
+              <DemoButtonFull>
+                          {plan.price === "Custom" ? "Contact Sales" : "Book Demo"}
+              </DemoButtonFull>
 
             </motion.div>
 

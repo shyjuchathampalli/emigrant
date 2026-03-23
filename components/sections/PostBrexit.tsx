@@ -25,7 +25,7 @@ const items = [
 export default function PostBrexit() {
 
   return (
-    <section id="brexit" className="relative py-20 bg-white overflow-hidden">
+    <section className="relative py-20 bg-white overflow-hidden">
 
       {/* Decorative UK Flag Stripe */}
 

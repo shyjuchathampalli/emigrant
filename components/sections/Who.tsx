@@ -12,27 +12,27 @@ import {
 const sectors = [
   {
     icon: Hospital,
-    title: "Healthcare & Care",
+    title: "Care Homes",
     desc: "Large sponsored workforce requiring constant visa and documentation monitoring."
   },
   {
     icon: Utensils,
-    title: "Hospitality",
+    title: "Hospitality Businesses",
     desc: "High turnover migrant workforce creating complex compliance obligations."
   },
   {
     icon: Laptop,
-    title: "Technology",
+    title: "IT & Consulting Firms",
     desc: "Startups and scaleups sponsoring global engineering talent."
   },
   {
     icon: Landmark,
-    title: "Finance",
+    title: "Recruitment Agencies",
     desc: "Highly regulated firms managing international professionals."
   },
   {
     icon: Briefcase,
-    title: "Professional Services",
+    title: "Professional Services Firms",
     desc: "Law firms and consultancies sponsoring international specialists."
   }
 ];

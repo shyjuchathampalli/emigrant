@@ -37,9 +37,9 @@ export default function Solution() {
 
                     <h2 className="mt-4 text-4xl md:text-5xl font-bold tracking-tight text-[#0b2150] leading-tight">
 
-                        A Smarter Infrastructure
+                        Meet eMigrant
                         <span className="block text-[#c1293e]">
-                            for Sponsor Licence Compliance
+                            Your Digital Compliance Co-Pilot
                         </span>
 
                     </h2>

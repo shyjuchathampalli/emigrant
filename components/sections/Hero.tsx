@@ -26,18 +26,11 @@ export default function Hero() {
 
           <h1 className="text-4xl md:text-5xl font-bold text-[#0b2150] leading-tight tracking-tight">
 
-            STAY COMPLIANT. HIRE SMART.
+            <small>STAY COMPLIANT. STAY CONFIDENT</small>
             <br />
-            UKVI-READY SPONSORSHIP SAAS.
+            Automate Your UKVI Sponsor Licence Compliance
 
           </h1>
-
-          <p className="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">
-
-            The definitive solution for UK companies managing migrant workers,
-            ensuring every audit is passed with confidence.
-
-          </p>
 
         </div>
 
@@ -86,9 +79,7 @@ export default function Hero() {
 
           <p className="text-gray-600 text-lg leading-relaxed">
 
-            eMigrant is an AI-powered compliance platform helping UK employers
-            manage sponsor licence duties, automate right-to-work checks,
-            track worker documentation, and remain audit-ready at all times.
+            eMigrant is an AI-powered compliance platform designed for UK employers sponsoring migrant workers. Manage immigration records, HR documentation, right-to-work checks, and audit readiness — all in one secure platform
 
           </p>
 
@@ -99,7 +90,7 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row justify-center gap-4">
 
             <DemoButton>
-            Book a Demo
+            Start Free Compliance Check : Book a Demo
             </DemoButton>
 
           </div>

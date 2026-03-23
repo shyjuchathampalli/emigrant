@@ -13,27 +13,27 @@ import {
 const problems = [
     {
         icon: FileWarning,
-        title: "Right-to-Work Evidence Often Goes Missing",
+        title: "Missing Right to Work documentation",
         desc: "Across many organisations, essential right-to-work documentation is stored inconsistently or not retained properly — creating immediate compliance exposure."
     },
     {
         icon: FolderSearch,
-        title: "Employee Records Become Fragmented",
+        title: "Poor employee record keeping",
         desc: "Worker documentation, contracts, and visa records are scattered across folders, emails, and HR systems with no single source of truth."
     },
     {
         icon: FileSpreadsheet,
-        title: "Compliance Is Managed in Spreadsheets",
+        title: "Lack of audit-ready files",
         desc: "Manual spreadsheets remain the default tool for tracking migrant workforce data — leaving organisations vulnerable to human error."
     },
     {
         icon: AlertTriangle,
-        title: "Audit Preparation Happens Too Late",
+        title: "Inadequate reporting during UKVI compliance visits",
         desc: "When UKVI compliance visits occur, many employers struggle to assemble the structured documentation required for inspection."
     },
     {
         icon: BadgeAlert,
-        title: "Salary Threshold & SOC Errors Slip Through",
+        title: "Salary threshold and SOC code errors",
         desc: "Incorrect salary thresholds or SOC classifications can place an organisation’s sponsor licence at serious risk."
     }
 ];
@@ -42,7 +42,7 @@ export default function Problem() {
 
     return (
 
-        <section className="py-28 bg-white relative overflow-hidden">
+        <section id="problem" className="py-28 bg-white relative overflow-hidden">
 
             {/* subtle brand glow */}
 
@@ -61,14 +61,11 @@ export default function Problem() {
                     </p>
 
                     <h2 className="mt-4 text-4xl md:text-5xl font-bold tracking-tight text-[#0b2150]">
-                        Why Sponsor Compliance Fails
+                        Sponsor Licence Compliance is Complex
                     </h2>
 
                     <p className="mt-6 text-lg text-gray-600 leading-relaxed">
-                        Most compliance failures do not occur because organisations ignore
-                        regulations — they happen because managing sponsor licence
-                        obligations manually becomes increasingly difficult as teams
-                        and records grow.
+                        Thousands of UK employers risk penalties, licence suspension, or revocation simply due to poor compliance record keeping. Many organisations struggle with:
                     </p>
 
                 </div>

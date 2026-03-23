@@ -39,7 +39,7 @@ export default function Navbar() {
 
 
                         <a
-                            href="#brexit"
+                            href="#problem"
                             className="text-gray-300 hover:text-white transition"
                         >
                             Why eMigrant

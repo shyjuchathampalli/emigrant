@@ -17,42 +17,42 @@ const features = [
     image: "/screen1.png",
     icon: BellRing,
     title: "Digital Compliance Dashboard",
-    desc: "Monitor sponsor licence obligations, worker records, and compliance risks from a unified dashboard.",
+    desc: "A real-time view of your sponsor compliance status. Monitor worker records, visa status, documentation gaps, and compliance alerts.",
     gradient: "from-[#0b2150]/80 via-[#0b2150]/40 to-transparent",
   },
   {
     image: "/screen2.png",
     icon: ClipboardCheck,
     title: "Worker Record Management",
-    desc: "Maintain structured migrant worker documentation in a secure and centralised system.",
+    desc: "Maintain complete migrant worker files, including passports, visas, right-to-work documents, BRP details, employment contracts, salary records, and contact information",
     gradient: "from-[#0b2150]/80 via-[#c1293e]/40 to-transparent",
   },
   {
     image: "/screen3.png",
     icon: BarChart3,
     title: "UKVI Compliance Monitoring",
-    desc: "Continuously track sponsor licence duties and maintain compliance with evolving Home Office regulations.",
+    desc: "Automated monitoring aligned with Home Office sponsor guidance, enabling you to track key compliance obligations including record keeping, reporting duties, attendance monitoring, and salary compliance.",
     gradient: "from-[#0b2150]/80 via-[#0b2150]/30 to-transparent",
   },
   {
     image: "/screen4.png",
     icon: BellRing,
     title: "AI Compliance Alerts",
-    desc: "Receive proactive alerts before visa expiry dates and reporting deadlines.",
+    desc: "Never miss a compliance obligation again. eMigrant proactively alerts you when visas are expiring, documents are missing, compliance risks arise, or worker data requires updating.",
     gradient: "from-[#0b2150]/80 via-[#c1293e]/30 to-transparent",
   },
   {
     image: "/screen5.png",
     icon: ClipboardCheck,
     title: "Digital Audit Readiness",
-    desc: "Prepare instantly for UKVI compliance visits with organised documentation.",
+    desc: "Be fully prepared for a UKVI compliance visit at any time with instantly generated, structured audit files — including migrant worker records, right-to-work evidence, salary data, attendance records, and HR policies — all organised and inspection-ready.",
     gradient: "from-[#0b2150]/80 via-[#0b2150]/30 to-transparent",
   },
   {
     image: "/screen6.png",
     icon: BarChart3,
     title: "Compliance Reporting",
-    desc: "Generate structured compliance reports for internal oversight.",
+    desc: "Generate comprehensive, audit-ready reports for sponsor licence compliance reviews, internal HR audits, immigration advisers, and Home Office inspections — ensuring accurate, structured documentation whenever required.",
     gradient: "from-[#0b2150]/80 via-[#c1293e]/30 to-transparent",
   },
 ];
@@ -91,7 +91,7 @@ export default function Features() {
             <h2 className="text-3xl md:text-4xl tracking-tight text-[#0b2150] font-semibold mt-3">
               Compliance Infrastructure
               <span className="block text-[#c1293e] mt-2">
-                Built for Modern Employers
+                Built for Sponsor Licence Holders
               </span>
             </h2>
 
